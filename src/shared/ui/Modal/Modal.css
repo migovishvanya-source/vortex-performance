@@ -1,0 +1,41 @@
+.vp-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-16);
+  z-index: var(--z-modal);
+}
+
+.vp-modal {
+  width: 100%;
+  max-width: 420px;
+  background-color: var(--bg-surface);
+  border: var(--border-width) solid var(--border-default);
+  border-radius: var(--card-radius);
+  padding: var(--card-pad);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+}
+
+.vp-modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.vp-modal__title {
+  font-size: var(--text-xl);
+  color: var(--text-heading);
+}
+
+.vp-modal__close {
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  font-size: var(--text-lg);
+  cursor: pointer;
+}
