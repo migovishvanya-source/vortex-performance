@@ -9,7 +9,7 @@ npm run dev
 ```
 
 ## Посилання на макет Figma
-[Vortex Performance — Figma](https://www.figma.com/design/PVQbXp9Y3i35P1VRzBJTco/Vortex-Perfomance--Copy---Copy-?node-id=2009-73)
+[Vortex Performance — Figma](https://www.figma.com/design/DdxlS020vU9A9t8kLFV7fm/Vortex-Perfomance--Copy-?node-id=0-1&t=5qCoxqyPA5qILf5T-1)
 
 ## Що зроблено
 - Перенесено дизайн-токени (первинні, семантичні для Dark/Light тем, компонентні) у `src/styles/tokens.css`.
