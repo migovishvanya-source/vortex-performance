@@ -1,16 +1,27 @@
-# React + Vite
+# Vortex Performance — Frontend (Лабораторна робота №5)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Початок розробки вебдодатку **Vortex Performance** за власним дизайн-макетом з Лабораторної роботи №4.
 
-Currently, two official plugins are available:
+## Команда запуску
+```bash
+npm install
+npm run dev
+```
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Посилання на макет Figma
+[Vortex Performance — Figma](https://www.figma.com/design/PVQbXp9Y3i35P1VRzBJTco/Vortex-Perfomance--Copy---Copy-?node-id=2009-73)
 
-## React Compiler
+## Що зроблено
+- Перенесено дизайн-токени (первинні, семантичні для Dark/Light тем, компонентні) у `src/styles/tokens.css`.
+- Реалізовано перемикання теми через атрибут `data-theme` на кореневому елементі `<html>` (`ThemeToggle` у шапці).
+- Створено базову бібліотеку UI-компонентів (`Button`, `Input`, `Modal` зі слотом `children`, `ThemeToggle`) з усіма інтерактивними станами (`default`, `hover`, `focus-visible`, `disabled`).
+- Зверстано адаптивну шапку (`Header`) та перший екран (`Hero`) для `1440px` і `360px` без захардкоджених значень поза файлом токенів.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Доказ відповідності (Макет vs Реалізація)
+| Версія | Реалізація (React) |
+| :--- | :--- |
+| **Desktop (1440px)** | ![Desktop](./docs/desktop.png) |
+| **Mobile (360px)** | ![Mobile](./docs/mobile.png) |
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+**Свідомі відхилення від макета:**
+У шапку додано кнопку перемикання теми (`ThemeToggle`), якої не було на статичному фреймі макета, для швидкого тестування світлої та темної тем.
