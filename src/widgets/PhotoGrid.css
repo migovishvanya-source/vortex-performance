@@ -1,0 +1,30 @@
+.photo-grid {
+  display: grid;
+  gap: var(--space-16);
+}
+
+.photo-grid--3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.photo-grid--4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.photo-grid__item {
+  width: 100%;
+  height: var(--photo-h, 270px);
+  border-radius: var(--radius-lg);
+  object-fit: cover;
+}
+
+@media (max-width: 767px) {
+  .photo-grid--3,
+  .photo-grid--4 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .photo-grid__item {
+    height: var(--photo-h-mobile, 167px);
+  }
+}

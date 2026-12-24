@@ -1,32 +1,40 @@
-/* 1. PRIMITIVES */
+/* ==========================================================================
+   VORTEX PERFORMANCE — дизайн-токени
+   Джерело: Figma "Vortex Perfomance (Copy)" / сторінка "01 Tokens"
+   Три рівні: Primitives → Semantic (Dark / Light) → Components
+   ========================================================================== */
+
 :root {
-  --gray-0: #FFFFFF;
-  --gray-50: #F4F6F8;
-  --gray-100: #E3E7EB;
-  --gray-300: #AAB2BC;
-  --gray-400: #8B949E;
-  --gray-500: #5F6870;
-  --gray-600: #4A525B;
-  --gray-700: #2A3037;
-  --gray-800: #1E2227;
-  --gray-900: #121212;
-  --gray-950: #0B1A1E;
+  /* ---------- 1. Primitives (палітра) ---------- */
+  --primitive-gray-0: #ffffff;
+  --primitive-gray-50: #f4f6f8;
+  --primitive-gray-100: #e3e7eb;
+  --primitive-gray-300: #aab2bc;
+  --primitive-gray-400: #8b949e;
+  --primitive-gray-500: #5f6870;
+  --primitive-gray-600: #4a525b;
+  --primitive-gray-700: #2a3037;
+  --primitive-gray-800: #1e2227;
+  --primitive-gray-900: #121212;
+  --primitive-gray-950: #0b1a1e;
 
-  --cyan-400: #22D3E6;
-  --cyan-700: #0E7490;
+  --primitive-cyan-700: #0e7490;
+  --primitive-cyan-400: #22d3e6;
 
-  --yellow-400: #FFC400;
-  --yellow-800: #8A6500;
+  --primitive-yellow-800: #8a6500;
+  --primitive-yellow-400: #ffc400;
 
-  --red-400: #FF6B6B;
-  --red-600: #C62828;
+  --primitive-red-600: #c62828;
+  --primitive-red-400: #ff6b6b;
 
-  --green-400: #4ADE80;
-  --green-700: #2E7D32;
+  --primitive-green-700: #2e7d32;
+  --primitive-green-400: #4ade80;
 
+  /* ---------- Spacing / Radius (сторінка "Numbers") ---------- */
   --space-4: 4px;
   --space-8: 8px;
   --space-12: 12px;
+  --space-20: 20px;
   --space-16: 16px;
   --space-24: 24px;
   --space-32: 32px;
@@ -36,85 +44,127 @@
   --radius-sm: 4px;
   --radius-md: 8px;
   --radius-lg: 12px;
+  --radius-full: 999px;
   --radius-pill: 999px;
 
-  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
-  --text-xs: 12px;
-  --text-sm: 14px;
-  --text-base: 16px;
-  --text-lg: 18px;
-  --text-xl: 20px;
-  --text-2xl: 24px;
-  --text-3xl: 32px;
-  --text-4xl: 40px;
+  /* ---------- Типографіка (Inter) ---------- */
+  --font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
 
-  --container-max: 1440px;
+  --font-size-12: 12px;
+  --line-height-12: 17px;
+  --font-size-13: 13px;
+  --line-height-13: 19px;
+  --font-size-14: 14px;
+  --line-height-14: 20px;
+  --font-size-15: 15px;
+  --line-height-15: 22px;
+  --font-size-16: 16px;
+  --line-height-16: 23px;
+  --font-size-17: 17px;
+  --line-height-17: 25px;
+  --font-size-18: 18px;
+  --line-height-18: 26px;
+  --font-size-20: 20px;
+  --line-height-20: 29px;
+  --font-size-22: 22px;
+  --line-height-22: 32px;
+  --font-size-24: 24px;
+  --line-height-24: 35px;
+  --font-size-26: 26px;
+  --line-height-26: 38px;
+  --font-size-28: 28px;
+  --line-height-28: 41px;
+  --font-size-36: 36px;
+  --line-height-36: 52px;
+
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* ---------- Розміри макета ---------- */
+  --layout-desktop: 1440px;
+  --layout-mobile: 360px;
+  --nav-height-desktop: 72px;
+  --nav-height-mobile: 56px;
+  --control-height: 48px;
+  --touch-target: 44px;
+  --focus-ring-width: 2px;
   --border-width: 1px;
-  --outline-width: 2px;
-  --outline-offset: 2px;
-  --z-header: 100;
-  --z-modal: 1000;
 }
 
-/* 2. SEMANTIC: DARK (За замовчуванням) */
+/* ---------- 2. Semantic: Dark (режим за замовчуванням) ---------- */
 :root,
-[data-theme="dark"] {
-  --bg-page: var(--gray-900);
-  --bg-surface: var(--gray-800);
-  --bg-raised: var(--gray-700);
+[data-theme='dark'] {
+  --color-bg-page: var(--primitive-gray-900);
+  --color-bg-surface: var(--primitive-gray-800);
+  --color-bg-raised: var(--primitive-gray-700);
 
-  --text-primary: var(--gray-50);
-  --text-secondary: var(--gray-300);
-  --text-heading: var(--yellow-400);
+  --color-text-primary: var(--primitive-gray-50);
+  --color-text-secondary: var(--primitive-gray-300);
+  --color-text-heading: var(--primitive-yellow-400);
 
-  --border-default: var(--gray-600);
-  --border-focus: var(--yellow-400);
+  --color-border-default: var(--primitive-gray-600);
+  --color-border-focus: var(--primitive-yellow-400);
 
-  --action-bg: var(--cyan-400);
-  --action-text: var(--gray-950);
-  --action-hover: var(--gray-0);
-  --action-pressed: var(--cyan-700);
-  --action-disabled-bg: var(--gray-700);
-  --action-disabled-text: var(--gray-400);
+  --color-action-bg: var(--primitive-cyan-400);
+  --color-action-text: var(--primitive-gray-950);
+  --color-action-hover: var(--primitive-gray-0);
+  --color-action-pressed: var(--primitive-cyan-700);
+  --color-action-disabled-bg: var(--primitive-gray-700);
+  --color-action-disabled-text: var(--primitive-gray-400);
 
-  --feedback-error: var(--red-400);
-  --feedback-success: var(--green-400);
+  --color-feedback-error: var(--primitive-red-400);
+  --color-feedback-success: var(--primitive-green-400);
 }
 
-/* 3. SEMANTIC: LIGHT */
-[data-theme="light"] {
-  --bg-page: var(--gray-0);
-  --bg-surface: var(--gray-50);
-  --bg-raised: var(--gray-100);
+/* ---------- 2. Semantic: Light ---------- */
+[data-theme='light'] {
+  --color-bg-page: var(--primitive-gray-0);
+  --color-bg-surface: var(--primitive-gray-50);
+  --color-bg-raised: var(--primitive-gray-100);
 
-  --text-primary: var(--gray-900);
-  --text-secondary: var(--gray-600);
-  --text-heading: var(--yellow-800);
+  --color-text-primary: var(--primitive-gray-900);
+  --color-text-secondary: var(--primitive-gray-600);
+  --color-text-heading: var(--primitive-yellow-800);
 
-  --border-default: var(--gray-300);
-  --border-focus: var(--cyan-700);
+  --color-border-default: var(--primitive-gray-300);
+  --color-border-focus: var(--primitive-cyan-700);
 
-  --action-bg: var(--cyan-700);
-  --action-text: var(--gray-0);
-  --action-hover: var(--gray-900);
-  --action-pressed: var(--gray-950);
-  --action-disabled-bg: var(--gray-100);
-  --action-disabled-text: var(--gray-500);
+  --color-action-bg: var(--primitive-cyan-700);
+  --color-action-text: var(--primitive-gray-0);
+  --color-action-hover: var(--primitive-gray-900);
+  --color-action-pressed: var(--primitive-gray-950);
+  --color-action-disabled-bg: var(--primitive-gray-100);
+  --color-action-disabled-text: var(--primitive-gray-500);
 
-  --feedback-error: var(--red-600);
-  --feedback-success: var(--green-700);
+  --color-feedback-error: var(--primitive-red-600);
+  --color-feedback-success: var(--primitive-green-700);
 }
 
-/* 4. COMPONENT TOKENS */
+/* ---------- 3. Components ---------- */
 :root {
-  --btn-radius: var(--radius-pill);
-  --btn-pad-x: var(--space-24);
-  --btn-pad-y: var(--space-12);
+  --button-bg: var(--color-action-bg);
+  --button-text: var(--color-action-text);
+  --button-hover-bg: var(--color-action-hover);
+  --button-pressed-bg: var(--color-action-pressed);
+  --button-disabled-bg: var(--color-action-disabled-bg);
+  --button-disabled-text: var(--color-action-disabled-text);
+  --button-pad-x: var(--space-24);
+  --button-radius: var(--radius-pill);
 
+  --input-bg: var(--color-bg-surface);
+  --input-border: var(--color-border-default);
+  --input-text: var(--color-text-primary);
+  --input-placeholder: var(--color-text-secondary);
+  --input-focus: var(--color-border-focus);
   --input-radius: var(--radius-md);
-  --input-pad-x: var(--space-16);
-  --input-pad-y: var(--space-12);
 
+  --card-bg: var(--color-bg-surface);
+  --card-title: var(--color-text-heading);
+  --card-text: var(--color-text-primary);
   --card-radius: var(--radius-lg);
   --card-pad: var(--space-24);
+
+  --nav-bg: var(--color-bg-surface);
+  --modal-bg: var(--color-bg-raised);
 }

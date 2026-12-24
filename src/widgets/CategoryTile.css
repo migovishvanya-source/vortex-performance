@@ -1,0 +1,43 @@
+.category-tile {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  color: var(--color-text-primary);
+}
+
+.category-tile__photo {
+  width: 100%;
+  height: 150px;
+  border-radius: var(--radius-lg);
+  object-fit: cover;
+}
+
+.category-tile__label {
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-14);
+  font-weight: var(--font-weight-semibold);
+  text-transform: uppercase;
+}
+
+.category-tile:hover .category-tile__label,
+.category-tile:focus-visible .category-tile__label {
+  color: var(--color-text-heading);
+}
+
+@media (max-width: 767px) {
+  .category-tile {
+    flex: none;
+    gap: var(--space-4);
+  }
+
+  .category-tile__photo {
+    width: 120px;
+    height: 80px;
+  }
+
+  .category-tile__label {
+    width: 120px;
+    font-size: var(--font-size-12);
+    line-height: var(--line-height-12);
+  }
+}
